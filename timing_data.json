@@ -1,0 +1,107 @@
+{
+  "astropy__astropy-14309": {
+    "wall_time_seconds": 177.6,
+    "exit_code": 0,
+    "patch_size_chars": 575
+  },
+  "astropy__astropy-7336": {
+    "wall_time_seconds": 90.3,
+    "exit_code": 0,
+    "patch_size_chars": 725
+  },
+  "django__django-10097": {
+    "wall_time_seconds": 660.2,
+    "exit_code": 0,
+    "patch_size_chars": 600
+  },
+  "matplotlib__matplotlib-13989": {
+    "wall_time_seconds": 172.6,
+    "exit_code": 0,
+    "patch_size_chars": 481
+  },
+  "pallets__flask-5014": {
+    "wall_time_seconds": 125.5,
+    "exit_code": 0,
+    "patch_size_chars": 980
+  },
+  "psf__requests-1142": {
+    "wall_time_seconds": 177.6,
+    "exit_code": 0,
+    "patch_size_chars": 490
+  },
+  "psf__requests-2317": {
+    "wall_time_seconds": 77.9,
+    "exit_code": 0,
+    "patch_size_chars": 832
+  },
+  "pydata__xarray-4075": {
+    "wall_time_seconds": 197.7,
+    "exit_code": 0,
+    "patch_size_chars": 756
+  },
+  "pylint-dev__pylint-4661": {
+    "wall_time_seconds": 174.3,
+    "exit_code": 0,
+    "patch_size_chars": 2209
+  },
+  "pylint-dev__pylint-4970": {
+    "wall_time_seconds": 207.8,
+    "exit_code": 0,
+    "patch_size_chars": 1773
+  },
+  "pytest-dev__pytest-10081": {
+    "wall_time_seconds": 264.6,
+    "exit_code": 0,
+    "patch_size_chars": 2224
+  },
+  "pytest-dev__pytest-5262": {
+    "wall_time_seconds": 106.6,
+    "exit_code": 0,
+    "patch_size_chars": 436
+  },
+  "scikit-learn__scikit-learn-13328": {
+    "wall_time_seconds": 171.2,
+    "exit_code": 0,
+    "patch_size_chars": 649
+  },
+  "scikit-learn__scikit-learn-14141": {
+    "wall_time_seconds": 89.4,
+    "exit_code": 0,
+    "patch_size_chars": 811
+  },
+  "astropy__astropy-14995": {
+    "wall_time_seconds": 250.1,
+    "exit_code": 0,
+    "patch_size_chars": 608
+  },
+  "django__django-13410": {
+    "wall_time_seconds": 66.1,
+    "exit_code": 0,
+    "patch_size_chars": 754
+  },
+  "matplotlib__matplotlib-20859": {
+    "wall_time_seconds": 109.1,
+    "exit_code": 0,
+    "patch_size_chars": 760
+  },
+  "mwaskom__seaborn-3069": {
+    "wall_time_seconds": 1075.3,
+    "exit_code": 0,
+    "patch_size_chars": 1500
+  },
+  "psf__requests-1766": {
+    "wall_time_seconds": 245.3,
+    "exit_code": 0,
+    "patch_size_chars": 450
+  },
+  "pydata__xarray-2905": {
+    "wall_time_seconds": 471.2,
+    "exit_code": 0,
+    "patch_size_chars": 550
+  },
+  "pylint-dev__pylint-6903": {
+    "wall_time_seconds": 106.9,
+    "exit_code": 0,
+    "patch_size_chars": 355
+  }
+}
